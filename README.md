@@ -1,0 +1,80 @@
+# Hackathon de EDOs - Calculo Numerico
+
+Relatorio posterior do Hackathon de Resolucao Numerica de Equacoes Diferenciais Ordinarias.
+
+Tema geral:
+
+> Quando uma ordem maior atrapalha: limites dos metodos classicos.
+
+Este repositorio contem os codigos, resultados numericos e textos de apoio para o relatorio.
+
+## Integrantes
+
+- Ana Flavia Freiria
+- Raissa Nunes Peret
+- Flavia Marcella Goncalves
+
+## Estrutura Do Projeto
+
+```text
+.
+├── Hackaton.pdf
+├── codigos_base.py
+├── main.py
+├── metodos_problema_2.py
+├── RESPOSTAS_PROBLEMA2.txt
+└── resultados/
+    ├── p2_energia_h_0.1.png
+    ├── p2_orbita_h_0.1.png
+    └── p2_convergencia_loglog.png
+```
+
+Descricao dos arquivos principais:
+
+- `Hackaton.pdf`: enunciado original do trabalho.
+- `codigos_base.py`: codigos base usados como referencia inicial.
+- `main.py`: arquivo principal para executar a secao da Ana.
+- `metodos_problema_2.py`: implementacao dos metodos numericos usados no Problema 2.
+- `resultados/`: pasta gerada automaticamente com os graficos.
+
+## Como Executar
+
+### 1. Abrir o terminal na pasta do projeto
+
+```bash
+cd ~/Downloads/Relatorio_Hackaton
+```
+
+### 2. Executar a main
+
+```bash
+python3 main.py
+```
+
+Ao executar, o programa:
+
+1. imprime o cabecalho do trabalho;
+2. executa os metodos numericos do Problema 2;
+3. mostra uma tabela comparativa no terminal;
+4. cria automaticamente a pasta `resultados/`, caso ela ainda nao exista;
+5. salva os graficos usados no relatorio.
+
+## Dependencias
+
+O codigo usa:
+
+- `numpy`
+- `matplotlib`
+
+Se for necessario instalar:
+
+```bash
+pip install numpy matplotlib
+```
+
+ou:
+
+```bash
+pip3 install numpy matplotlib
+```
+

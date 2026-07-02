@@ -85,7 +85,7 @@ python3 main.py
 Ao executar, o programa:
 
 1. imprime o cabecalho do trabalho;
-2. executa os metodos numericos do Problema 2;
+2. executa os metodos numericos dos problemas selecionados;
 3. mostra uma tabela comparativa no terminal;
 4. cria automaticamente a pasta `resultados/`, caso ela ainda nao exista;
 5. salva os graficos usados no relatorio.

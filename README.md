@@ -37,15 +37,46 @@ Descricao dos arquivos principais:
 - `metodos_problema_2.py`: implementacao dos metodos numericos usados no Problema 2.
 - `resultados/`: pasta gerada automaticamente com os graficos.
 
-## Como Executar
+## Como Baixar E Executar
 
-### 1. Abrir o terminal na pasta do projeto
+### 1. Abrir o terminal em Downloads
 
 ```bash
-cd ~/Downloads/Relatorio_Hackaton
+cd ~/Downloads
 ```
 
-### 2. Executar a main
+### 2. Clonar o repositorio
+
+```bash
+git clone https://github.com/anafreiria/Hackaton.git
+```
+
+### 3. Entrar na pasta do projeto
+
+```bash
+cd Hackaton
+```
+
+### 4. Instalar dependencias, se necessario
+
+O codigo usa:
+
+- `numpy`
+- `matplotlib`
+
+Para instalar:
+
+```bash
+pip install numpy matplotlib
+```
+
+ou:
+
+```bash
+pip3 install numpy matplotlib
+```
+
+### 5. Executar a main
 
 ```bash
 python3 main.py
@@ -58,23 +89,3 @@ Ao executar, o programa:
 3. mostra uma tabela comparativa no terminal;
 4. cria automaticamente a pasta `resultados/`, caso ela ainda nao exista;
 5. salva os graficos usados no relatorio.
-
-## Dependencias
-
-O codigo usa:
-
-- `numpy`
-- `matplotlib`
-
-Se for necessario instalar:
-
-```bash
-pip install numpy matplotlib
-```
-
-ou:
-
-```bash
-pip3 install numpy matplotlib
-```
-

@@ -6,7 +6,7 @@ Tema geral:
 
 > Quando uma ordem maior atrapalha: limites dos metodos classicos.
 
-Este repositorio contem os codigos, resultados numericos e textos de apoio para o relatorio.
+Este repositorio contém os codigos, resultados numéricos e os gráficos gerados.
 
 ## Integrantes
 
@@ -35,6 +35,7 @@ Descricao dos arquivos principais:
 - `codigos_base.py`: codigos base usados como referencia inicial.
 - `main.py`: arquivo principal para executar a secao da Ana.
 - `metodos_problema_2.py`: implementacao dos metodos numericos usados no Problema 2.
+- `metodos_problema_3.py`: implementacao do sistema de Lorenz e dos metodos usados no Problema 3.
 - `resultados/`: pasta gerada automaticamente com os graficos.
 
 ## Como Baixar E Executar
@@ -80,6 +81,13 @@ pip3 install numpy matplotlib
 
 ```bash
 python3 main.py
+```
+
+Para executar apenas um problema:
+
+```bash
+python3 main.py p2
+python3 main.py p3
 ```
 
 Ao executar, o programa:

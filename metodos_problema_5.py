@@ -19,8 +19,28 @@ SINAIS_TROCA = np.array([1.0, -1.0, 1.0, -1.0])  # valor de s(t) em cada trecho
 
 
 def sinal_quadrado(t):
-    """s(t) = sign(sin(2 pi t)) in {-1, +1} (onda quadrada / PWM)."""
-    return np.sign(np.sin(FREQ * t))
+    """s(t) = sign(sin(2 pi t)) in {-1, +1} (onda quadrada / PWM).
+
+    Nos instantes exatos de troca (t = k/2, onde sin(2*pi*t)=0), o valor de
+    sign(...) e formalmente 0, o que e inconsistente com a definicao de uma
+    onda quadrada (que so assume +-1). Como a malha de integracao usada nos
+    experimentos de convergencia (h = 0.1, 0.05, ..., 0.0005) cai sempre
+    exatamente sobre esses instantes (0.5, 1.0, 1.5 sao todos multiplos
+    inteiros de cada h testado), e necessario fixar uma convencao explicita
+    para nao introduzir um vies silencioso nessas avaliacoes. Adota-se a
+    convencao "continua pela direita": em t = k/2 usa-se o valor do trecho
+    que comeca em t (mesma convencao usada em solucao_exata_descontinua,
+    que usa searchsorted(..., side='right')).
+    """
+    t = np.asarray(t, dtype=float)
+    escalar = (t.ndim == 0)
+    t = np.atleast_1d(t)
+    s = np.sign(np.sin(FREQ * t))
+    zero = (s == 0)
+    if np.any(zero):
+        eps = 1e-9
+        s = np.where(zero, np.sign(np.sin(FREQ * (t + eps))), s)
+    return float(s[0]) if escalar else s
 
 
 def sinal_suave(t):

@@ -79,18 +79,19 @@ cd Hackaton
 O codigo usa:
 
 - `numpy`
+- `scipy`
 - `matplotlib`
 
 Para instalar:
 
 ```bash
-pip install numpy matplotlib
+pip install numpy scipy matplotlib
 ```
 
 ou:
 
 ```bash
-pip3 install numpy matplotlib
+pip3 install numpy scipy matplotlib
 ```
 
 ### 5. Executar a main

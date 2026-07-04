@@ -5,7 +5,7 @@ Hackathon de EDOs - Relatorio posterior
 Integrantes:
   Ana Flavia Freiria
   Raissa Nunes Peret
-  Flavia Marcella Goncalves Moreira
+  Flavia Marcella Goncalves
 
 """
 
@@ -164,7 +164,7 @@ def salvar_estudo_convergencia(hs, pasta):
 def main():
     imprimir_cabecalho()
 
-    print("SECAO 2 - Ana Flávia Freiria")
+    print("SECAO 1 - Ana Flávia Freiria")
     print("Problema 2: Conservação - A orbita que encolhe")
     print("Comparacao entre Euler explicito, RK4, Euler simpletico e Verlet")
     print("=" * 72)
